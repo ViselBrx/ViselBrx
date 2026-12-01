@@ -34,10 +34,10 @@ Theme and extension creator :D
 | [**DDLC**](https://github.com/ViselBrx/DDLC-Extension) | Extension | A **Doki Doki Literature Club** look, written in TypeScript. |
 | [**Nocturne City**](https://github.com/ViselBrx/NocturneCity-Extension) | Extension | A night-time style in dark tones, easy on the eyes. |
 | [**Dark Fantasy**](https://github.com/ViselBrx/DarkFantasy-Extension) | Extension | A dark fantasy aesthetic with a heavier, more dramatic mood. |
-| [**Vinland Saga**](https://github.com/ViselBrx/VinlandSaga-Theme) | Theme | A theme inspired by the world of **Vinland Saga**. |
+| [**Vinland Saga**](https://github.com/ViselBrx/VinlandSaga-Theme) | Extension | A theme inspired by the world of **Vinland Saga**. |
 | [**Zenkai Pro**](https://github.com/ViselBrx/Zenkai-Extension-Pro) | Extension | Part of the [Zenkai](https://zenkai-streaming.vercel.app) ecosystem. |
 | [**Zenkai Extension**](https://github.com/Zenkai-Team/Zenkai-Extension) | Extension | The team's official extension, built with Zenkai-Team. |
-
+| [**Lunar Moon Theme**](https://github.com/ViselBrx/Lunar-Theme) | Extension | A collection of three elegant dark themes and lunar-inspired icons for VS Code.
 <br/>
 
 <img src="./Assets/divider.svg" width="70%" alt=""/>
