@@ -10,12 +10,11 @@
 <br/>
 
 ![Projects](https://img.shields.io/badge/themes%20%26%20extensions-7-ff8fa3?style=for-the-badge&labelColor=1d0f35)
-![Org](https://img.shields.io/badge/Zenkai--Team-8b5cf6?style=for-the-badge&labelColor=1d0f35)
 ![Location](https://img.shields.io/badge/S%C3%A3o_Paulo-Brazil-c4b5fd?style=for-the-badge&labelColor=1d0f35)
 
 <br/>
 
-Theme and extension creator, building with <a href="https://github.com/Zenkai-Team"><b>Zenkai-Team</b></a>.
+Theme and extension creator :D
 
 <sub>💜 &nbsp; This is my secondary profile — the main one is <a href="https://github.com/zenvexy"><b>zenvexy</b></a> &nbsp; 💜</sub>
 
