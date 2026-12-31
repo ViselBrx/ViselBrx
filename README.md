@@ -22,26 +22,6 @@ Theme and extension creator :D
 
 <img src="./Assets/divider.svg" width="70%" alt=""/>
 
-## ✦ Themes & Extensions ✦
-
-<sub>Everything here is inspired by a universe I love.</sub>
-
-<br/>
-
-| Project | Type | About |
-| :-- | :--: | :-- |
-| [**Hell's Paradise**](https://github.com/ViselBrx/HellsParaside-Extension) | Extension | Inspired by **Jigokuraku**, bringing the atmosphere of the manga/anime. |
-| [**DDLC**](https://github.com/ViselBrx/DDLC-Extension) | Extension | A **Doki Doki Literature Club** look, written in TypeScript. |
-| [**Nocturne City**](https://github.com/ViselBrx/NocturneCity-Extension) | Extension | A night-time style in dark tones, easy on the eyes. |
-| [**Dark Fantasy**](https://github.com/ViselBrx/DarkFantasy-Extension) | Extension | A dark fantasy aesthetic with a heavier, more dramatic mood. |
-| [**Vinland Saga**](https://github.com/ViselBrx/VinlandSaga-Theme) | Extension | A theme inspired by the world of **Vinland Saga**. |
-| [**Zenkai Pro**](https://github.com/ViselBrx/Zenkai-Extension-Pro) | Extension | Part of the [Zenkai](https://zenkai-streaming.vercel.app) ecosystem. |
-| [**Zenkai Extension**](https://github.com/Zenkai-Team/Zenkai-Extension) | Extension | The team's official extension, built with Zenkai-Team. |
-| [**Lunar Moon Theme**](https://github.com/ViselBrx/Lunar-Theme) | Extension | A collection of three elegant dark themes and lunar-inspired icons for VS Code.
-<br/>
-
-<img src="./Assets/divider.svg" width="70%" alt=""/>
-
 ## ✦ Tech Stack ✦
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-ffb792?style=for-the-badge&logo=javascript&logoColor=1d0f35)
